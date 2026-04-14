@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lecionário IELB</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Lecionário de Leituras Bíblicas</h1>
+      <p class="subtitle">Tempo da Igreja (IELB) + API.Bible</p>
+
+      <section class="controls">
+        <label>Data <input type="date" id="date" /></label>
+        <label>
+          Tipo
+          <select id="type">
+            <option value="daily">Diária</option>
+            <option value="service">Culto/Festa</option>
+          </select>
+        </label>
+        <label>
+          Tradução
+          <select id="translation">
+            <option>ARA</option>
+            <option>NAA</option>
+            <option>NTLH</option>
+          </select>
+        </label>
+        <button id="load">Carregar leitura</button>
+      </section>
+
+      <section class="actions">
+        <button id="pdf">Exportar PDF (litúrgico)</button>
+        <button id="whatsapp">Compartilhar no WhatsApp</button>
+      </section>
+
+      <section id="result"></section>
+
+      <hr />
+      <h2>Widget embutível</h2>
+      <pre>&lt;script src="/widget.js" data-date="2026-04-14" data-type="daily" data-translation="ARA"&gt;&lt;/script&gt;</pre>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>
